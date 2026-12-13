@@ -24,17 +24,20 @@ window.SOLIST_SUBS = [
   {
     name: "🚀 Динамичный список 50 серверов",
     link: "https://random.solovyov-jenya2004.workers.dev/?n=50#🚀 all_subs",
-    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":"
+    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":",
+    hidden: true
   },
   {
     name: "🚀 Динамичный список 100 серверов",
     link: "https://random.solovyov-jenya2004.workers.dev/?n=100#🚀 all_subs",
-    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":"
+    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":",
+    hidden: true
   },
   {
     name: "🚀 Динамичный список 200 серверов",
     link: "https://random.solovyov-jenya2004.workers.dev/?n=200#🚀 all_subs",
-    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":"
+    updt: "https://api.github.com/repos/solovyov-jenya2004/all_subs/commits||\"date\":",
+    hidden: true
   },
   {
     name: "Igareck",
